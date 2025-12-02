@@ -1,0 +1,3 @@
+This is a placeholder for the robot.glb file.
+Please replace this with a real GLB/GLTF model.
+If you don't have one, the RobotAssistant component will fallback to a capsule geometry.
